@@ -11,8 +11,8 @@
   <img src="https://img.shields.io/badge/Javascript-6495ED?style-for-the-badge&logo-html5&logoColor=black">
 </div>
 
- # Time
+ # Contribuição para o desenvolvimento do projeto
 
- Rubem Paixão: linkedin.com.br/rubempx
+Informar bugs, desenvolver novas funcionalidades, apresentar sugestões etc...
 
 
